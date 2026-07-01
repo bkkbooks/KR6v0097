@@ -1,0 +1,48 @@
+canonical_identifier: bkk:krp/KR6v0097/v1
+canonical_location: https://kanripo.org/bkk/KR6v0097/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 金剛經頌（擬）
+  identifiers:
+    alt_id:
+    - W09n0073e
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW09/ZW09n0073e.xml
+    old_id: ZW09n0073e
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0097_001.yaml, hash: 'sha256:5472ac94e2210e3e49ee39fb7f82772edd5f664bce1f92cd5db23db9cd6a4ed7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0097_001.markers.yaml, hash: 'sha256:39adb4fe7b417dbcb5183957fd6054aeef6500818b0347ee0ac3e8acd7c1a929'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0097_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 2229
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0097_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 錄文五
+  type: mulu
+  level: 1
+hash: sha256:d7f4c96c44fb6274febfc6b6839bbb8770d117df60a771551df1b342114ffb82
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+editions:
+- short: ZW

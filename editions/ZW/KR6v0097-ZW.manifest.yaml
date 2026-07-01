@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6v0097/ZW/v1
+canonical_location: https://kanripo.org/bkk/KR6v0097/ZW/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 金剛經頌（擬）
+  identifiers:
+    krp: KR6v0097
+    cbeta: ZW09n0073e
+    cbeta_old_id: ZW09n0073e
+    authorityid: CA0008507
+    json_key: ZW0073e
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/ZW/ZW09/ZW09n0073e.xml
+    old_id: ZW09n0073e
+  edition:
+    short: ZW
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0097_001-ZW.yaml, hash: 'sha256:0fe24374021b1888dfa8fbc6c9f533812e116a0be9609ef09654b4b07dc3b9a7'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0097_001-ZW.markers.yaml, hash: 'sha256:d25bfbb0800b6c483253d9a29dd59824541ef8f35157fd6716b16eb374e5bfd2'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0097_ZW_001-juan-start
+    span:
+    - body
+    - 0
+    - 2229
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0097_ZW_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 錄文五
+  type: mulu
+  level: 1
+hash: sha256:24dd13d8f30da554594afef028beeff3cadc6cda4b3ec1ac350d64a3d2eb1713
